@@ -1,5 +1,5 @@
 # Convolutional Initialization for Data-Efficient Vision Transformers
-### [Project Page](https://osiriszjq.github.io/impulse_init) | [Paper](https://arxiv.org/pdf/2401.12511.pdf)
+### [Paper](https://arxiv.org/pdf/2401.12511.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 
